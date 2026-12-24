@@ -1,8 +1,11 @@
 import streamlit as st
-
+from groq import Groq
 
 st.title("AI Quiz Generator")
 
+key= "gsk-84255"
+
+model= "gemini-neon"
 
 api_key = st.text_input("Enter your Gemini key:")
 
@@ -24,6 +27,8 @@ with col3:
         "Difficulty Level:",
         options=["Easy", "Medium", "Hard"],
     )
+
+
 with col4:
     question_type = st.selectbox(
         "Type of Questions:",
